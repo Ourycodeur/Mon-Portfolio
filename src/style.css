@@ -1,0 +1,338 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #071018;
+}
+
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(34, 211, 238, 0.14), transparent 32rem),
+    radial-gradient(circle at 85% 10%, rgba(251, 191, 36, 0.08), transparent 24rem),
+    #071018;
+}
+
+a,
+button {
+  @apply transition;
+}
+
+a:focus-visible,
+button:focus-visible {
+  @apply outline outline-2 outline-offset-4 outline-cyan;
+}
+
+.skip-link {
+  @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-cyan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink;
+}
+
+.site-header {
+  @apply fixed inset-x-0 top-0 z-40 border-b border-line bg-ink/80 backdrop-blur-xl;
+}
+
+.brand-mark {
+  @apply grid h-10 w-10 place-items-center rounded-full border border-cyan/30 bg-cyan/10 text-sm text-cyan;
+}
+
+.nav-menu {
+  @apply hidden items-center gap-1 text-sm text-slate-300 lg:flex;
+}
+
+.nav-menu a:not(.btn) {
+  @apply rounded-md px-3 py-2 hover:bg-white/5 hover:text-white;
+}
+
+.menu-toggle {
+  @apply grid h-11 w-11 place-items-center rounded-md border border-line bg-white/5 lg:hidden;
+}
+
+.menu-toggle span:not(.sr-only) {
+  @apply block h-0.5 w-5 rounded-full bg-slate-200;
+}
+
+.menu-toggle[aria-expanded="true"] {
+  @apply border-cyan/50 bg-cyan/10;
+}
+
+.section-pad {
+  @apply py-20 sm:py-24;
+}
+
+.section-muted {
+  @apply bg-night/70;
+}
+
+.hero-section {
+  @apply relative min-h-screen overflow-hidden pt-32 sm:pt-36;
+}
+
+.hero-section::after {
+  content: "";
+  @apply pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-cyan/40 to-transparent;
+}
+
+.eyebrow {
+  @apply mb-4 text-sm font-semibold uppercase tracking-[0.24em] text-cyan;
+}
+
+.hero-copy h1 {
+  @apply max-w-4xl text-5xl font-black leading-tight text-white sm:text-6xl lg:text-7xl;
+}
+
+.hero-title {
+  @apply mt-5 text-2xl font-semibold text-mint sm:text-3xl;
+}
+
+.hero-lead {
+  @apply mt-6 max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl;
+}
+
+.hero-objective {
+  @apply mt-4 max-w-2xl text-base leading-7 text-slate-400;
+}
+
+.hero-actions {
+  @apply mt-8 flex flex-wrap gap-3;
+}
+
+.btn {
+  @apply inline-flex min-h-11 items-center justify-center rounded-md border px-5 py-3 text-sm font-semibold;
+}
+
+.btn-small {
+  @apply min-h-10 px-4 py-2;
+}
+
+.btn-primary {
+  @apply border-cyan/70 bg-cyan text-ink shadow-glow hover:-translate-y-0.5 hover:bg-cyan/90;
+}
+
+.btn-secondary {
+  @apply border-mint/40 bg-mint/10 text-mint hover:-translate-y-0.5 hover:bg-mint/15;
+}
+
+.btn-ghost {
+  @apply border-line bg-white/5 text-slate-100 hover:-translate-y-0.5 hover:border-cyan/40 hover:bg-white/10;
+}
+
+.profile-shell {
+  @apply relative mx-auto w-full max-w-md rounded-[1.5rem] border border-line bg-panel/70 p-4 shadow-glow;
+}
+
+.profile-shell::before {
+  content: "";
+  @apply absolute -inset-3 -z-10 rounded-[2rem] bg-gradient-to-br from-cyan/20 via-violet/10 to-amber/10 blur-2xl;
+}
+
+.profile-shell img {
+  @apply aspect-square w-full rounded-[1.1rem] object-cover;
+}
+
+.profile-card {
+  @apply absolute bottom-7 left-7 right-7 rounded-lg border border-line bg-ink/85 p-4 backdrop-blur;
+}
+
+.profile-card span,
+.project-label {
+  @apply text-xs font-semibold uppercase tracking-[0.2em] text-amber;
+}
+
+.profile-card strong {
+  @apply mt-1 block text-lg text-white;
+}
+
+.profile-card p {
+  @apply mt-2 text-sm leading-6 text-slate-300;
+}
+
+.section-heading {
+  @apply mb-10 max-w-3xl;
+}
+
+.section-heading h2,
+.report-band h2,
+.contact-panel h2 {
+  @apply text-3xl font-bold leading-tight text-white sm:text-4xl;
+}
+
+.panel,
+.mini-card,
+.skill-card,
+.timeline-item,
+.step-card {
+  @apply rounded-lg border border-line bg-panel/75 p-6;
+}
+
+.panel h3,
+.mini-card h3,
+.skill-card h3,
+.timeline-item h3,
+.project-card h3,
+.step-card h3 {
+  @apply text-xl font-semibold text-white;
+}
+
+.panel p,
+.mini-card p,
+.timeline-item p,
+.project-card p,
+.report-band p {
+  @apply mt-3 leading-7 text-slate-300;
+}
+
+.mini-card {
+  @apply hover:-translate-y-1 hover:border-cyan/40 hover:bg-panel;
+}
+
+.skill-card {
+  @apply hover:border-cyan/40;
+}
+
+.skill-card-header {
+  @apply mb-5 flex flex-wrap items-center justify-between gap-3;
+}
+
+.skill-card-header span {
+  @apply rounded-full border border-cyan/25 bg-cyan/10 px-3 py-1 text-xs font-semibold text-cyan;
+}
+
+.tag-cloud {
+  @apply flex flex-wrap gap-2;
+}
+
+.tag-cloud span {
+  @apply rounded-full border border-line bg-white/[0.04] px-3 py-1.5 text-sm text-slate-200;
+}
+
+.timeline {
+  @apply relative grid gap-5 md:grid-cols-2;
+}
+
+.timeline-item span {
+  @apply mb-3 block text-sm font-semibold text-cyan;
+}
+
+.projects-grid {
+  @apply grid gap-6 lg:grid-cols-2;
+}
+
+.project-card {
+  @apply overflow-hidden rounded-lg border border-line bg-panel/80 hover:-translate-y-1 hover:border-cyan/40;
+}
+
+.project-card img {
+  @apply h-52 w-full border-b border-line object-cover;
+}
+
+.project-card-body {
+  @apply p-6;
+}
+
+.project-card h3 {
+  @apply mt-2;
+}
+
+.project-detail {
+  @apply text-sm text-slate-400;
+}
+
+.project-links {
+  @apply mt-6 flex flex-wrap gap-3;
+}
+
+.project-links a {
+  @apply rounded-md border border-line px-3 py-2 text-sm font-semibold text-slate-100 hover:border-cyan/50 hover:bg-cyan/10 hover:text-cyan;
+}
+
+.report-band,
+.contact-panel {
+  @apply grid gap-8 rounded-lg border border-cyan/20 bg-gradient-to-br from-panel to-night p-6 shadow-glow sm:p-8 lg:grid-cols-[1.1fr_0.9fr];
+}
+
+.report-actions,
+.contact-links {
+  @apply flex flex-col justify-center gap-3;
+}
+
+.steps-grid {
+  @apply grid gap-5 md:grid-cols-2 lg:grid-cols-5;
+}
+
+.step-card {
+  @apply min-h-44;
+}
+
+.step-card span {
+  @apply mb-5 block text-3xl font-black text-cyan/70;
+}
+
+.clean-list {
+  @apply mt-4 grid gap-3 text-slate-300;
+}
+
+.clean-list li {
+  @apply border-l-2 border-cyan/40 pl-3;
+}
+
+.contact-links a,
+.contact-links span {
+  @apply rounded-md border border-line bg-white/[0.04] px-4 py-3 text-slate-200;
+}
+
+.contact-links a {
+  @apply hover:border-cyan/50 hover:text-cyan;
+}
+
+.back-to-top {
+  @apply fixed bottom-5 right-5 z-30 hidden h-11 w-11 rounded-full border border-cyan/40 bg-cyan text-lg font-black text-ink shadow-glow hover:-translate-y-1;
+}
+
+.back-to-top.is-visible {
+  @apply grid place-items-center;
+}
+
+@media (max-width: 1023px) {
+  .nav-menu {
+    @apply absolute left-4 right-4 top-[4.75rem] hidden rounded-lg border border-line bg-ink/95 p-3 shadow-glow;
+  }
+
+  .nav-menu.is-open {
+    @apply grid;
+  }
+
+  .nav-menu a {
+    @apply w-full;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-copy h1 {
+    @apply text-4xl;
+  }
+
+  .profile-card {
+    @apply static mt-4;
+  }
+
+  .btn {
+    @apply w-full;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

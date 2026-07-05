@@ -1,0 +1,21 @@
+<svg width="960" height="540" viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Scoring credit bancaire</title>
+  <desc id="desc">Illustration abstraite d'un tableau de scoring credit et d'une jauge de risque.</desc>
+  <rect width="960" height="540" fill="#071018"/>
+  <rect x="72" y="76" width="816" height="388" rx="24" fill="#101C2A" stroke="#223244"/>
+  <rect x="112" y="118" width="310" height="42" rx="10" fill="#12283A"/>
+  <rect x="112" y="188" width="224" height="16" rx="8" fill="#22D3EE"/>
+  <rect x="112" y="224" width="280" height="16" rx="8" fill="#334155"/>
+  <rect x="112" y="260" width="250" height="16" rx="8" fill="#334155"/>
+  <rect x="112" y="326" width="150" height="54" rx="14" fill="#22D3EE"/>
+  <rect x="278" y="326" width="150" height="54" rx="14" fill="#162536" stroke="#34D399"/>
+  <path d="M610 362C566.37 362 531 326.63 531 283C531 239.37 566.37 204 610 204C653.63 204 689 239.37 689 283" stroke="#334155" stroke-width="30" stroke-linecap="round"/>
+  <path d="M610 362C566.37 362 531 326.63 531 283C531 239.37 566.37 204 610 204C633.7 204 654.95 214.44 669.42 230.96" stroke="#FBBF24" stroke-width="30" stroke-linecap="round"/>
+  <path d="M610 283L670 246" stroke="#22D3EE" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="610" cy="283" r="14" fill="#22D3EE"/>
+  <rect x="724" y="188" width="96" height="34" rx="17" fill="#34D399"/>
+  <rect x="724" y="244" width="76" height="34" rx="17" fill="#FBBF24"/>
+  <rect x="724" y="300" width="108" height="34" rx="17" fill="#8B5CF6"/>
+  <text x="112" y="147" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="22" font-weight="700">Credit risk score</text>
+  <text x="560" y="424" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">Decision support</text>
+</svg>

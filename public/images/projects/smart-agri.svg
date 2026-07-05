@@ -1,0 +1,21 @@
+<svg width="960" height="540" viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Agri</title>
+  <desc id="desc">Illustration d'une application de prediction de rendement agricole.</desc>
+  <rect width="960" height="540" fill="#071018"/>
+  <rect x="80" y="96" width="800" height="348" rx="26" fill="#101C2A" stroke="#223244"/>
+  <path d="M126 362C190 302 251 316 310 354C374 395 435 344 486 306C553 256 619 276 694 332C748 372 797 366 838 340" stroke="#34D399" stroke-width="10" stroke-linecap="round"/>
+  <path d="M138 384H820" stroke="#223244" stroke-width="4"/>
+  <rect x="146" y="142" width="180" height="92" rx="18" fill="#12283A" stroke="#34D399"/>
+  <rect x="390" y="142" width="180" height="92" rx="18" fill="#12283A" stroke="#22D3EE"/>
+  <rect x="634" y="142" width="180" height="92" rx="18" fill="#12283A" stroke="#FBBF24"/>
+  <text x="178" y="194" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="22" font-weight="700">Pluie</text>
+  <text x="420" y="194" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="22" font-weight="700">Culture</text>
+  <text x="668" y="194" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="22" font-weight="700">Rendement</text>
+  <circle cx="214" cy="282" r="20" fill="#34D399"/>
+  <circle cx="282" cy="282" r="20" fill="#34D399"/>
+  <circle cx="248" cy="248" r="20" fill="#22D3EE"/>
+  <path d="M248 302V352" stroke="#34D399" stroke-width="8" stroke-linecap="round"/>
+  <rect x="558" y="286" width="178" height="30" rx="15" fill="#22D3EE"/>
+  <rect x="558" y="334" width="132" height="30" rx="15" fill="#8B5CF6"/>
+  <rect x="558" y="382" width="92" height="30" rx="15" fill="#FBBF24"/>
+</svg>

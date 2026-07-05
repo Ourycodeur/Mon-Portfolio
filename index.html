@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio Data Scientist Machine Learning de Mamadou Oury Balde : projets ML, RAG, deploiement et conduite de projet data."
+    />
+    <title>Mamadou Oury Balde | Data Scientist Machine Learning</title>
+  </head>
+  <body class="bg-ink text-slate-100 antialiased">
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <header class="site-header" id="top">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8" aria-label="Navigation principale">
+        <a href="#accueil" class="flex items-center gap-3 font-semibold tracking-wide text-white">
+          <span class="brand-mark" aria-hidden="true">MOB</span>
+          <span class="hidden sm:inline">Mamadou Oury Balde</span>
+        </a>
+        <button class="menu-toggle lg:hidden" type="button" aria-controls="primary-menu" aria-expanded="false">
+          <span class="sr-only">Ouvrir le menu</span>
+          <span></span><span></span><span></span>
+        </button>
+        <div id="primary-menu" class="nav-menu" data-menu>
+          <a href="#accueil">Accueil</a>
+          <a href="#apropos">A propos</a>
+          <a href="#competences">Competences</a>
+          <a href="#parcours">Parcours</a>
+          <a href="#projets">Projets</a>
+          <a href="#rapport">Rapport</a>
+          <a href="#soft-skills">Soft skills</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-small btn-primary" href="/cv/Mamadou_Oury_Balde_Stage_IA.pdf" target="_blank" rel="noreferrer">Telecharger CV</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="accueil" class="hero-section section-pad">
+        <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.08fr_0.92fr] lg:px-8">
+          <div class="hero-copy">
+            <p class="eyebrow">Conakry, Guinee • Data & Machine Learning</p>
+            <h1>Mamadou Oury Balde</h1>
+            <p class="hero-title">Data Scientist Machine Learning</p>
+            <p class="hero-lead">
+              Je concois des solutions Data & Machine Learning orientees metier, de l'analyse des besoins jusqu'au deploiement de modeles exploitables.
+            </p>
+            <p class="hero-objective">
+              Objectif : evoluer vers un poste de Data Scientist, Machine Learning Engineer ou Tech Lead.
+            </p>
+            <div class="hero-actions" aria-label="Actions principales">
+              <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+              <a class="btn btn-secondary" href="/cv/Mamadou_Oury_Balde_Stage_IA.pdf" target="_blank" rel="noreferrer">Telecharger mon CV</a>
+              <a class="btn btn-ghost" href="https://github.com/Ourycodeur" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="btn btn-ghost" href="https://huggingface.co/MOB2408" target="_blank" rel="noreferrer">Hugging Face</a>
+            </div>
+          </div>
+          <div class="profile-shell" aria-label="Portrait de Mamadou Oury Balde">
+            <img id="profile-image" src="" alt="Portrait de Mamadou Oury Balde" />
+            <div class="profile-card">
+              <span>Projet principal</span>
+              <strong>Scoring credit bancaire</strong>
+              <p>Classification supervisee, API, interface Streamlit et aide a la decision.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="apropos" class="section-pad reveal-section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="section-heading">
+            <p class="eyebrow">A propos</p>
+            <h2>Construire des solutions data utiles et comprehensibles.</h2>
+          </div>
+          <div class="grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+            <div class="panel">
+              <p class="text-lg leading-8 text-slate-300">
+                Etudiant en Licence 3 Maths Informatique a l'Universite Gamal Abdel Nasser de Conakry et apprenant OpenClassrooms en Data Scientist Machine Learning, je developpe des projets orientes Machine Learning, deploiement, RAG et aide a la decision. Mon objectif est de construire des solutions data utiles, exploitables par les metiers et faciles a expliquer.
+              </p>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-3 lg:grid-cols-1" id="about-cards"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="competences" class="section-pad section-muted reveal-section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="section-heading">
+            <p class="eyebrow">Competences</p>
+            <h2>Une base ML solide, renforcee par le deploiement et la conduite de projet.</h2>
+          </div>
+          <div class="grid gap-5 md:grid-cols-2" id="skills-grid"></div>
+        </div>
+      </section>
+
+      <section id="parcours" class="section-pad reveal-section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="section-heading">
+            <p class="eyebrow">Parcours</p>
+            <h2>Formation scientifique, projets appliques et experience terrain.</h2>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </section>
+
+      <section id="projets" class="section-pad section-muted reveal-section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="section-heading">
+            <p class="eyebrow">Projets</p>
+            <h2>Des cas concrets, de l'analyse au deploiement.</h2>
+          </div>
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+      </section>
+
+      <section id="rapport" class="section-pad reveal-section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="report-band">
+            <div>
+              <p class="eyebrow">Rapport Data & ML</p>
+              <h2>Conduite de projet : Scoring credit bancaire</h2>
+              <p>
+                Le rapport analyse le projet Credit_Home sous l'angle metier, technique et methodologique : besoin bancaire, pipeline ML, deploiement, risques, KPI de suivi et points de vigilance autour de l'interpretabilite, de la fiabilite et du risque metier.
+              </p>
+            </div>
+            <div class="report-actions">
+              <a class="btn btn-primary" href="/reports/rapport-conduite-projet-data-ml.md">Lire le rapport</a>
+              <a class="btn btn-secondary" href="https://github.com/Ourycodeur/Credit_Home" target="_blank" rel="noreferrer">Voir GitHub</a>
+              <a class="btn btn-ghost" href="https://huggingface.co/spaces/MOB2408/Credit_model" target="_blank" rel="noreferrer">Voir la demo</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="demarche" class="section-pad section-muted reveal-section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="section-heading">
+            <p class="eyebrow">Demarche projet</p>
+            <h2>Piloter un projet Data & ML au-dela du modele.</h2>
+          </div>
+          <div class="steps-grid" id="project-steps"></div>
+        </div>
+      </section>
+
+      <section id="soft-skills" class="section-pad reveal-section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="section-heading">
+            <p class="eyebrow">Soft skills</p>
+            <h2>Une posture professionnelle orientee apprentissage, clarte et impact.</h2>
+          </div>
+          <div class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
+            <div class="panel">
+              <div class="tag-cloud" id="soft-skills-list"></div>
+            </div>
+            <div class="grid gap-4">
+              <article class="panel">
+                <h3>Ce que ces projets m'ont apporte</h3>
+                <p>
+                  Ces projets m'ont permis de mieux comprendre le role d'un Data Scientist Machine Learning : il ne s'agit pas seulement d'entrainer des modeles, mais aussi de comprendre un besoin metier, structurer une solution, evaluer ses limites, la rendre exploitable et communiquer clairement les resultats.
+                </p>
+              </article>
+              <article class="panel">
+                <h3>Axes d'amelioration</h3>
+                <ul class="clean-list" id="improvement-list"></ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section-pad section-muted reveal-section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="contact-panel">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>Ouvert aux opportunites de stage, alternance ou mission junior en Data Science / Machine Learning.</h2>
+            </div>
+            <div class="contact-links">
+              <a href="mailto:kobeoury96@gmail.com">kobeoury96@gmail.com</a>
+              <a href="https://github.com/Ourycodeur" target="_blank" rel="noreferrer">github.com/Ourycodeur</a>
+              <a href="https://huggingface.co/MOB2408" target="_blank" rel="noreferrer">huggingface.co/MOB2408</a>
+              <span>Conakry, Guinee</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-to-top" type="button" aria-label="Retour en haut">↑</button>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
